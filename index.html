@@ -269,7 +269,7 @@ html, body { height: 100%; width: 100%; overflow: hidden; font-family: 'DM Sans'
   <div id="header">
     <div id="title-block">
       <div id="title">ROMA - La Città Eterna</div>
-      <div id="subtitle">Guide - 13-16 Juin 2026</div>
+      <div id="subtitle">Guide - 18-21 Juin 2026</div>
     </div>
     <div id="buttons">
       <button class="hbtn gps" id="btn-gps" type="button">GPS</button>
@@ -399,25 +399,39 @@ const POIS = [
 // { lat:41.9, lng:12.49, prio:'air', label:'LOG', name:'Hotel ...', desc:'...', tip:'...' }
 const SPECIALS = [
   {
-    lat: 41.8975, lng: 12.4794,
-    prio: 'air', label: 'H1',
-    name: 'Cozy Luxury Room Pantheon',
-    desc: 'Premier hébergement du séjour. Via del Piè di Marmo, 16 — en plein cœur historique, à deux pas du Panthéon.',
-    tip: 'Check-in dès votre arrivée à Rome. Position idéale pour rayonner à pied vers le Panthéon, Navone et le Campo de\'Fiori.'
+    lat: 41.9046, lng: 12.4884,
+    prio: 'air', label: 'KING',
+    name: 'Hôtel King',
+    desc: 'Hébergement du séjour, du 18 au 21 juin. Via Sistina, 131, 00187 Roma RM — entre Trinità dei Monti et Piazza Barberini, à deux pas de la Place d\'Espagne.',
+    tip: 'Position très centrale : Trevi, Piazza di Spagna et le Pincio sont accessibles à pied. Station de métro Barberini (ligne A) toute proche.'
   },
   {
     lat: 41.9064, lng: 12.4535,
     prio: 'sp', label: 'VAT',
-    name: 'Musées du Vatican — RDV 13/06 10h30',
-    desc: 'Rendez-vous le 13 juin à 10h30 pour la visite des Musées du Vatican. Entrée : Viale Vaticano, 00120 Città del Vaticano.',
-    tip: 'Arriver 10 minutes avant. L\'entrée des groupes/réservations est distincte de la file générale — repérer le panneau "Booking".'
+    name: 'Vatican — vendredi 19/06 10h30',
+    desc: 'Visite du Vatican le vendredi 19 juin à 10h30. Entrée des Musées : Viale Vaticano, 00120 Città del Vaticano.',
+    tip: 'Arriver 10 à 15 minutes avant. L\'entrée des réservations est distincte de la file générale — repérer le panneau "Booking / Online tickets".'
   },
   {
-    lat: 41.8762, lng: 12.5143,
-    prio: 'air', label: 'H2',
-    name: 'Airbnb La Spezia',
-    desc: 'Second hébergement à partir du 14 juin à 16h00. V. La Spezia, 35, 00182 Roma.',
-    tip: 'Check-in à partir de 16h00 le 14 juin. Quartier Appio-Latino, bien desservi par les transports.'
+    lat: 41.8902, lng: 12.4922,
+    prio: 'sp', label: 'COL',
+    name: 'Colisée — samedi 20/06 11h15',
+    desc: 'Visite du Colisée le samedi 20 juin à 11h15. Accès par la Piazza del Colosseo.',
+    tip: 'Se présenter à l\'heure du créneau avec le billet (souvent couplé Forum + Palatin). Contrôle de sécurité à l\'entrée : prévoir un peu de marge.'
+  },
+  {
+    lat: 41.9142, lng: 12.4922,
+    prio: 'sp', label: 'BORG',
+    name: 'Villa Borghese — dimanche 21/06 10h00',
+    desc: 'Visite de la Villa Borghese le dimanche 21 juin à 10h00. Galleria Borghese, Piazzale Scipione Borghese, 5.',
+    tip: 'Créneau horaire strict à la Galerie Borghèse. Arriver en avance pour profiter aussi des jardins autour, avant ou après la visite.'
+  },
+  {
+    lat: 41.9286, lng: 12.4736,
+    prio: 'sp', label: 'EINA',
+    name: 'Concert Ludovico Einaudi — vendredi 19/06 20h00',
+    desc: 'Concert de Ludovico Einaudi le vendredi 19 juin à 20h00. Auditorium Parco della Musica — Via Pietro de Coubertin, 30, 00196 Roma RM.',
+    tip: 'Au nord du centre, hors zone piétonne : anticiper le trajet (bus ou tram 2 depuis Flaminio, ligne A). Arriver en avance pour récupérer les billets.'
   }
 ];
 
